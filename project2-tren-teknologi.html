@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Project 2 Tren Teknologi — Sehan, Universitas Budi Luhur">
+<title>PROJECT 02 // TREN TEKNOLOGI — SEHAN</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+:root{scroll-padding-top:90px}
+body{min-height:100vh}
+.project-shell{max-width:1120px;margin:0 auto;padding:46px 22px 80px}
+.project-hero{padding:44px 34px;border:1px solid var(--cyan);background:linear-gradient(135deg,rgba(0,246,255,.09),rgba(2,10,15,.94) 55%,rgba(255,43,214,.07));box-shadow:0 0 28px rgba(0,246,255,.12);position:relative;overflow:hidden}
+.project-hero:after{content:"";position:absolute;width:240px;height:240px;border:1px solid rgba(0,246,255,.22);border-radius:50%;right:-70px;top:-80px;box-shadow:0 0 0 25px rgba(0,246,255,.025),0 0 0 55px rgba(0,246,255,.02)}
+.kicker{font:13px "Share Tech Mono";color:var(--teal);letter-spacing:3px}
+.project-hero h1{font:clamp(34px,7vw,68px)/1.05 "Share Tech Mono";color:#eaffff;margin:15px 0;text-shadow:3px 0 var(--cyan),-2px 0 var(--pink)}
+.project-hero p{max-width:700px;color:#b4d6d8;line-height:1.8}
+.meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.meta span,.topic-link{border:1px solid rgba(0,246,255,.42);padding:7px 11px;color:var(--cyan);font:11px "Share Tech Mono";text-decoration:none}
+.contents{display:flex;gap:9px;flex-wrap:wrap;margin:24px 0 32px}
+.topic{margin:24px 0;padding:26px;border:1px solid rgba(0,246,255,.34);background:rgba(2,10,15,.91);box-shadow:0 0 18px rgba(0,246,255,.05);scroll-margin-top:95px}
+.topic-head{display:flex;align-items:center;gap:14px;margin-bottom:15px}
+.topic-number{font:30px "Share Tech Mono";color:var(--pink);text-shadow:0 0 12px rgba(255,43,214,.35)}
+.topic h2{font:clamp(20px,3vw,28px) "Share Tech Mono";color:var(--cyan);margin:0}
+.topic h3{font:17px "Share Tech Mono";color:var(--teal);margin:22px 0 9px}
+.topic p,.topic li{color:#c3dfe1;line-height:1.85;font-size:14px}
+.topic ul,.topic ol{padding-left:22px}
+.topic li{margin:6px 0}
+.topic strong{color:#f2ffff}
+.data-table{width:100%;border-collapse:collapse;margin:14px 0;color:#c3dfe1;font-size:13px}
+.data-table th,.data-table td{border:1px solid rgba(0,246,255,.24);padding:11px;text-align:left;vertical-align:top}
+.data-table th{color:var(--teal);background:rgba(0,246,255,.06);font-family:"Share Tech Mono"}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0}
+.flow div{border:1px solid rgba(0,246,255,.4);background:rgba(0,246,255,.05);padding:15px 10px;text-align:center;color:var(--cyan);font:14px "Share Tech Mono"}
+.flow small{display:block;color:#a8c9cb;font:11px "Space Mono";margin-top:8px;line-height:1.6}
+.callout{border-left:3px solid var(--pink);padding:12px 16px;background:rgba(255,43,214,.06);margin:18px 0;color:#d5e9ea;line-height:1.8}
+.end-card{padding:25px;border:1px solid var(--teal);background:rgba(0,255,213,.05);line-height:1.9;color:#d1eded}
+.actions-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.backtop{position:fixed;right:18px;bottom:18px;background:#06151b;border:1px solid var(--cyan);padding:10px 13px;color:var(--cyan);text-decoration:none;font:12px "Share Tech Mono";z-index:60}
+@media(max-width:720px){.project-shell{padding:24px 13px 55px}.project-hero{padding:28px 20px}.topic{padding:19px 16px}.flow{grid-template-columns:1fr 1fr}.data-table{font-size:11px}.data-table th,.data-table td{padding:8px}}
+@media print{body{background:#fff;color:#111;cursor:auto}.grid,.scanlines,.vignette,#matrix,#particles,#rain,#cursor-glow,#cursor-trail,.navbar,.backtop,.actions-row{display:none!important}.project-shell{max-width:none;padding:0}.project-hero,.topic,.end-card{background:#fff!important;color:#111!important;box-shadow:none;border:1px solid #999;break-inside:avoid}.project-hero h1,.topic h2,.topic h3,.topic p,.topic li,.kicker,.topic-number,.meta span,.end-card{color:#111!important;text-shadow:none}.topic p,.topic li{font-size:11pt}.data-table{color:#111}.data-table th{color:#111}}
+</style>
+</head>
+<body>
+<canvas id="matrix"></canvas><canvas id="particles"></canvas><canvas id="rain"></canvas><div class="grid"></div><div class="scanlines"></div><div class="vignette"></div><div id="cursor-glow"></div><div id="cursor-trail"></div>
+<header class="navbar">
+<a class="brand" href="index.html"><span class="brand-mark">◈</span> SEHAN<span class="dim">//</span>SYSTEM</a>
+<nav><a href="index.html">[01] HOME</a><a class="active" href="#top">[02] PROJECT 2</a><a href="#q1">[03] JAWABAN</a><a href="#kesimpulan">[04] KESIMPULAN</a></nav>
+<div class="online"><i></i> SYSTEM ONLINE</div>
+</header>
+<main id="top" class="project-shell">
+<section class="project-hero">
+<div class="kicker">// ACADEMIC PROJECT / 2026</div>
+<h1>PROJECT 02<br>TREN TEKNOLOGI</h1>
+<p>Analisis penerapan teknologi informasi modern dalam pendidikan, bisnis, pemerintahan, layanan kesehatan, dan dunia kerja.</p>
+<div class="meta"><span>AUTHOR: SEHAN</span><span>UNIVERSITAS BUDI LUHUR</span><span>PROGRAM: TEKNIK INFORMATIKA</span></div>
+<div class="actions-row"><button class="btn primary" onclick="window.print()">PRINT / SAVE PDF</button><a class="btn" href="index.html">← BACK TO HOME</a></div>
+</section>
+<div class="contents" aria-label="Daftar isi">
+<a class="topic-link" href="#q1">01 / AI EDUCATION</a><a class="topic-link" href="#q2">02 / CLOUD COMPUTING</a><a class="topic-link" href="#q3">03 / SMART CITY</a><a class="topic-link" href="#q4">04 / HOSPITAL IS</a><a class="topic-link" href="#q5">05 / FUTURE WORK</a>
+</div>
+<section class="topic" id="q1">
+<div class="topic-head"><span class="topic-number">01</span><h2>Penerapan AI untuk Pembelajaran di Universitas</h2></div>
+<p>Universitas yang menerapkan <strong>Artificial Intelligence (AI)</strong> membutuhkan infrastruktur hardware, software, jaringan, dan data yang saling terintegrasi. Sistem ini dapat membantu mahasiswa belajar, membantu dosen mengevaluasi pembelajaran, serta memberikan rekomendasi materi sesuai kebutuhan.</p>
+<h3>A. Kebutuhan Hardware</h3><ul><li>Server dengan prosesor yang memadai untuk menjalankan aplikasi AI.</li><li>GPU untuk mempercepat komputasi dan pemrosesan model AI.</li><li>RAM dan penyimpanan SSD berkapasitas sesuai jumlah pengguna dan data.</li><li>Komputer atau laptop untuk dosen, mahasiswa, dan administrator.</li><li>Perangkat backup atau network-attached storage (NAS) untuk menjaga ketersediaan data.</li></ul>
+<h3>B. Kebutuhan Software</h3><ul><li>Sistem operasi server seperti Linux atau Windows Server.</li><li>Bahasa pemrograman Python serta framework AI seperti TensorFlow atau PyTorch.</li><li>Database seperti MySQL atau PostgreSQL.</li><li>Learning Management System (LMS) untuk mengelola materi, tugas, dan aktivitas belajar.</li><li>Aplikasi AI untuk chatbot akademik, rekomendasi materi, dan analisis hasil pembelajaran.</li></ul>
+<h3>C. Kebutuhan Jaringan</h3><ul><li>Koneksi internet yang stabil dan memiliki kapasitas memadai.</li><li>LAN dan Wi-Fi kampus untuk menghubungkan perangkat.</li><li>Router, switch, dan firewall untuk mengatur serta melindungi komunikasi jaringan.</li><li>Sistem autentikasi agar hanya pengguna berwenang yang dapat mengakses layanan.</li><li>Cloud infrastructure apabila universitas menggunakan layanan AI berbasis cloud.</li></ul>
+<h3>D. Kebutuhan Data</h3><ul><li>Materi kuliah, modul, dan referensi pembelajaran.</li><li>Data akademik dan aktivitas pembelajaran mahasiswa.</li><li>Hasil tugas, kuis, dan evaluasi yang relevan.</li><li>Dataset berkualitas yang memiliki izin penggunaan dan representasi memadai.</li></ul>
+<div class="callout"><strong>Kesimpulan:</strong> AI dapat meningkatkan efektivitas pembelajaran melalui rekomendasi materi, bantuan belajar, dan analisis akademik. Universitas tetap harus menjaga privasi, keamanan, dan ketepatan data mahasiswa.</div>
+</section>
+<section class="topic" id="q2">
+<div class="topic-head"><span class="topic-number">02</span><h2>Peralihan 500 Komputer Perusahaan ke Cloud Computing</h2></div>
+<p><strong>Cloud computing</strong> adalah penyediaan sumber daya komputasi seperti server, penyimpanan, database, dan aplikasi melalui jaringan internet. Perusahaan dengan 500 komputer dapat memindahkan sebagian atau seluruh layanan tertentu ke cloud sesuai kebutuhan operasional.</p>
+<h3>A. Manfaat</h3><ol><li><strong>Efisiensi infrastruktur:</strong> mengurangi kebutuhan membeli dan merawat seluruh server fisik sendiri.</li><li><strong>Skalabilitas:</strong> kapasitas komputasi dan penyimpanan dapat ditambah atau dikurangi sesuai kebutuhan.</li><li><strong>Aksesibilitas:</strong> karyawan dapat mengakses aplikasi dan data dari lokasi yang diizinkan.</li><li><strong>Kolaborasi:</strong> dokumen dan aplikasi dapat digunakan bersama dengan pengaturan hak akses.</li><li><strong>Backup dan pemulihan:</strong> layanan cloud dapat menyediakan fasilitas pencadangan dan pemulihan data.</li></ol>
+<h3>B. Komponen Biaya</h3>
+<table class="data-table"><thead><tr><th>Komponen</th><th>Penjelasan</th></tr></thead><tbody><tr><td>Langganan cloud</td><td>Biaya komputasi, penyimpanan, database, dan aplikasi.</td></tr><tr><td>Migrasi</td><td>Analisis, pemindahan data, dan penyesuaian aplikasi lama.</td></tr><tr><td>Jaringan</td><td>Peningkatan koneksi internet dan perangkat jaringan.</td></tr><tr><td>Keamanan</td><td>Enkripsi, pemantauan, autentikasi, dan pengelolaan akses.</td></tr><tr><td>Pelatihan</td><td>Peningkatan kemampuan karyawan dan administrator.</td></tr><tr><td>Operasional</td><td>Monitoring penggunaan, dukungan teknis, dan pengelolaan layanan.</td></tr></tbody></table>
+<h3>C. Tantangan</h3><ul><li>Ketergantungan terhadap koneksi internet dan ketersediaan penyedia cloud.</li><li>Risiko kebocoran data apabila konfigurasi dan hak akses tidak dikelola dengan benar.</li><li>Biaya langganan dapat meningkat jika penggunaan tidak dipantau.</li><li>Kompatibilitas aplikasi lama dan proses migrasi yang kompleks.</li><li>Penyesuaian prosedur kerja dan keterampilan karyawan.</li></ul>
+<h3>D. Strategi Solusi</h3><p>Perusahaan dapat menerapkan migrasi bertahap dan mengevaluasi aplikasi sebelum dipindahkan. Model <strong>hybrid cloud</strong> dapat dipilih untuk menggabungkan sistem lokal dengan layanan cloud. Perusahaan juga perlu membuat anggaran, kebijakan backup, enkripsi, autentikasi multifaktor, serta pemantauan biaya dan keamanan.</p>
+<div class="callout"><strong>Kesimpulan:</strong> Cloud computing berpotensi meningkatkan fleksibilitas dan efisiensi perusahaan, tetapi keputusan migrasi harus mempertimbangkan total biaya, keamanan, konektivitas, dan kesiapan sumber daya manusia.</div>
+</section>
+<section class="topic" id="q3">
+<div class="topic-head"><span class="topic-number">03</span><h2>Integrasi IoT, Big Data, dan AI untuk Smart City</h2></div>
+<p><strong>Smart city</strong> adalah konsep pengelolaan kota dengan memanfaatkan teknologi digital untuk meningkatkan pelayanan publik, efisiensi sumber daya, dan kualitas hidup masyarakat.</p>
+<h3>A. Internet of Things (IoT)</h3><p>IoT menghubungkan sensor dan perangkat agar dapat mengumpulkan serta mengirimkan data. Contohnya sensor lalu lintas, sensor kualitas udara, sensor ketinggian air, lampu jalan pintar, dan sistem parkir digital.</p>
+<h3>B. Big Data</h3><p>Big Data digunakan untuk mengumpulkan, menyimpan, dan menganalisis data dalam jumlah besar dari berbagai sumber. Pemerintah dapat menganalisis pola kemacetan, penggunaan transportasi umum, kondisi lingkungan, dan kebutuhan layanan publik.</p>
+<h3>C. Artificial Intelligence (AI)</h3><p>AI dapat menganalisis pola dari data dan menghasilkan prediksi atau rekomendasi. Contohnya membantu memperkirakan kepadatan lalu lintas, mendeteksi perubahan kualitas udara, dan memberikan informasi otomatis kepada masyarakat.</p>
+<h3>D. Alur Integrasi</h3>
+<div class="flow"><div>IoT<small>Sensor mengumpulkan data lapangan</small></div><div>BIG DATA<small>Data disimpan dan dianalisis</small></div><div>AI<small>Pola dipelajari dan prediksi dibuat</small></div><div>LAYANAN PUBLIK<small>Petugas mengambil tindakan</small></div></div>
+<h3>E. Contoh Penerapan</h3><ul><li><strong>Transportasi:</strong> data sensor membantu pengaturan lalu lintas dan informasi transportasi.</li><li><strong>Lingkungan:</strong> sensor memantau kualitas udara dan kondisi sungai.</li><li><strong>Penanggulangan banjir:</strong> pemantauan ketinggian air membantu mengirimkan peringatan dini.</li><li><strong>Pelayanan masyarakat:</strong> chatbot memberikan informasi prosedur dan layanan pemerintah.</li></ul>
+<div class="callout"><strong>Kesimpulan:</strong> Integrasi IoT, Big Data, dan AI membantu pemerintah mengambil keputusan berbasis data. Sistem perlu dilengkapi keamanan, perlindungan privasi, dan pengawasan manusia agar keputusan tetap dapat dipertanggungjawabkan.</div>
+</section>
+<section class="topic" id="q4">
+<div class="topic-head"><span class="topic-number">04</span><h2>Sistem Informasi Pasien Terintegrasi di Rumah Sakit</h2></div>
+<p>Sistem informasi rumah sakit menghubungkan bagian pendaftaran, dokter, perawat, laboratorium, farmasi, dan administrasi agar informasi pasien dapat dikelola secara terstruktur.</p>
+<h3>A. Perangkat Komputer</h3><ul><li>Komputer untuk petugas pendaftaran dan administrasi.</li><li>Komputer atau perangkat kerja untuk dokter dan perawat.</li><li>Server aplikasi dan server database.</li><li>Scanner dan printer untuk kebutuhan dokumen.</li><li>Perangkat penyimpanan dan backup yang dikelola secara aman.</li></ul>
+<h3>B. Database</h3><p>Database dapat menggunakan sistem seperti PostgreSQL, MySQL, atau Microsoft SQL Server sesuai kebutuhan dan rancangan rumah sakit. Informasi yang dikelola meliputi:</p><ul><li>Identitas dan nomor rekam medis pasien.</li><li>Riwayat pemeriksaan dan rekam medis elektronik.</li><li>Diagnosis, tindakan, dan resep.</li><li>Hasil laboratorium dan pemeriksaan penunjang.</li><li>Jadwal dokter, data farmasi, dan administrasi.</li></ul>
+<h3>C. Infrastruktur Jaringan</h3><ul><li>LAN untuk menghubungkan perangkat di setiap unit.</li><li>Wi-Fi terkelola untuk perangkat yang memerlukan mobilitas.</li><li>Router dan switch untuk mengatur komunikasi jaringan.</li><li>Firewall dan segmentasi jaringan untuk membatasi akses.</li><li>Koneksi cadangan dan sistem pemantauan ketersediaan layanan.</li></ul>
+<h3>D. Alur Kerja Sistem</h3><ol><li>Petugas mendaftarkan pasien dan membuat atau menemukan nomor rekam medis.</li><li>Dokter membuka informasi pasien sesuai kewenangannya.</li><li>Hasil pemeriksaan dan tindakan dicatat ke sistem.</li><li>Resep diteruskan ke bagian farmasi dan permintaan pemeriksaan ke laboratorium.</li><li>Informasi yang relevan tersimpan sehingga dapat digunakan kembali oleh petugas berwenang.</li></ol>
+<div class="callout"><strong>Catatan keamanan:</strong> Data kesehatan merupakan informasi sensitif. Rumah sakit perlu menerapkan pembatasan akses berdasarkan peran, enkripsi, audit log, backup, dan prosedur perlindungan data.</div>
+<div class="callout"><strong>Kesimpulan:</strong> Sistem terintegrasi mempercepat alur pelayanan, mengurangi duplikasi pencatatan, dan membantu tenaga medis memperoleh informasi yang dibutuhkan secara tepat.</div>
+</section>
+<section class="topic" id="q5">
+<div class="topic-head"><span class="topic-number">05</span><h2>Dampak AI dan Robotika terhadap Dunia Kerja</h2></div>
+<p>AI dan robotika mengubah cara organisasi bekerja. Sebagian tugas rutin dapat diotomatisasi, sementara pekerjaan baru juga muncul untuk merancang, mengelola, mengawasi, dan mengamankan teknologi tersebut.</p>
+<h3>A. Dampak Positif</h3><ul><li>Meningkatkan produktivitas dan efisiensi proses.</li><li>Membantu analisis informasi dalam jumlah besar.</li><li>Mengurangi pekerjaan berulang dan mendukung konsistensi proses.</li><li>Mendorong munculnya profesi baru di bidang teknologi.</li><li>Mendukung inovasi di industri, kesehatan, pendidikan, dan layanan publik.</li></ul>
+<h3>B. Tantangan dan Dampak Negatif</h3><ul><li>Beberapa tugas dan jenis pekerjaan dapat berkurang atau berubah.</li><li>Pekerja perlu meningkatkan keterampilan agar dapat beradaptasi.</li><li>Kesenjangan keterampilan digital dapat semakin terlihat.</li><li>Organisasi harus mengelola risiko privasi, bias, dan keamanan sistem AI.</li><li>Keputusan penting tetap memerlukan tanggung jawab dan pengawasan manusia.</li></ul>
+<h3>C. Kompetensi Lulusan Perguruan Tinggi</h3>
+<table class="data-table"><thead><tr><th>Kompetensi</th><th>Contoh kemampuan</th></tr></thead><tbody><tr><td>Programming</td><td>Python, Java, C++, dan pengembangan perangkat lunak.</td></tr><tr><td>Artificial Intelligence</td><td>Dasar machine learning, evaluasi model, dan penggunaan AI yang bertanggung jawab.</td></tr><tr><td>Cyber Security</td><td>Keamanan jaringan, sistem, aplikasi, dan perlindungan data.</td></tr><tr><td>Data Science</td><td>Pengolahan, visualisasi, dan analisis data.</td></tr><tr><td>Cloud Computing</td><td>Dasar infrastruktur, layanan, dan pengelolaan cloud.</td></tr><tr><td>Soft Skills</td><td>Berpikir kritis, komunikasi, kreativitas, dan kerja sama tim.</td></tr><tr><td>Adaptability</td><td>Kemampuan belajar dan menyesuaikan diri dengan teknologi baru.</td></tr></tbody></table>
+<h3>D. Persiapan Mahasiswa Teknik Informatika</h3><p>Mahasiswa perlu memperkuat dasar algoritma dan pemrograman, database, jaringan komputer, sistem operasi, keamanan siber, serta konsep AI dan cloud computing. Pengetahuan teknis perlu dilengkapi etika profesi, komunikasi, kemampuan memecahkan masalah, dan pengalaman proyek.</p>
+<div class="callout"><strong>Kesimpulan:</strong> AI dan robotika mengubah kebutuhan kompetensi dunia kerja. Lulusan perguruan tinggi perlu menguasai teknologi sekaligus memiliki kemampuan berpikir kritis, kreativitas, etika, dan adaptasi.</div>
+</section>
+<section class="end-card" id="kesimpulan">
+<div class="kicker">// FINAL SUMMARY</div>
+<h2 style="font-family:'Share Tech Mono';color:var(--teal)">KESIMPULAN UMUM</h2>
+<p>Perkembangan Artificial Intelligence, Cloud Computing, Internet of Things, Big Data, dan robotika membawa perubahan dalam pendidikan, bisnis, pemerintahan, layanan kesehatan, serta dunia kerja.</p>
+<p>Teknologi tersebut dapat meningkatkan efisiensi, produktivitas, dan kualitas pelayanan. Namun, penerapannya membutuhkan infrastruktur yang sesuai, keamanan dan perlindungan data, perencanaan biaya, serta sumber daya manusia yang kompeten.</p>
+<p>Sebagai mahasiswa Teknik Informatika, kita perlu terus mengembangkan kemampuan teknis dan nonteknis agar mampu memahami, menerapkan, dan mengembangkan teknologi secara bertanggung jawab.</p>
+<div class="meta"><span>SEHAN</span><span>TEKNIK INFORMATIKA</span><span>UNIVERSITAS BUDI LUHUR</span></div>
+</section>
+</main>
+<a class="backtop" href="#top">↑ TOP</a>
+<script src="script.js"></script>
+</body></html>
